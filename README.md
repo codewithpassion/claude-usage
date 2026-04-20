@@ -52,4 +52,4 @@ console.log(usage.five_hour.utilization);
 
 ## License
 
-No license granted. See the disclaimer above.
+MIT — see [LICENSE](./LICENSE). The disclaimer above still applies.

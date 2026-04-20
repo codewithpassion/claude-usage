@@ -1,6 +1,7 @@
 {
   "name": "claude-usage-lib",
   "version": "0.0.1",
+  "license": "MIT",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
